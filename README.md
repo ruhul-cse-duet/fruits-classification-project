@@ -2,6 +2,9 @@
 
 Streamlit interface for a custom CNN (ResNet-style) that predicts 109 fruit categories from the Fruits 360 dataset lineage. The project ships with pretrained weights (`model/resnet_Model.pth`) and a polished UI optimized for demos or quick experiments.
 
+## Apps link below
+https://fruits-classification-system.streamlit.app/
+
 ### Features
 - 109-label classifier with probability output (model cached on first use).
 - Modern Streamlit UI with custom CSS theme.
